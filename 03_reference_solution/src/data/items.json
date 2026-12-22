@@ -1,0 +1,122 @@
+[
+  {
+    "id": "CV-01",
+    "platform": "Linux",
+    "arch": "x86_64",
+    "checksum": "sha256:9f82a4d1e7c0b3a6...18c4 (tar.zst · 42 MB)",
+    "titleZh": "CrateVault CLI v4.8 Linux 静态包",
+    "titleEn": "CrateVault CLI v4.8 Linux Static",
+    "noteZh": "musl 零依赖静态编译包，适用 CI/CD 容器。 ",
+    "noteEn": "Zero-dependency musl static tarball tailored for CI runners."
+  },
+  {
+    "id": "CV-02",
+    "platform": "Linux",
+    "arch": "arm64",
+    "checksum": "sha256:4c19e2f8a901d3b5...77a2 (deb · 38 MB)",
+    "titleZh": "Edge Daemon v4.8 ARM64 Deb 包",
+    "titleEn": "Edge Daemon v4.8 ARM64 Deb",
+    "noteZh": "针对 Graviton 与树莓派边缘节点优化。",
+    "noteEn": "Tuned for AWS Graviton and edge ARM64 clusters."
+  },
+  {
+    "id": "CV-03",
+    "platform": "Linux",
+    "arch": "x86_64",
+    "checksum": "sha256:7b30d9c4f12e85a1...49e8 (rpm · 46 MB)",
+    "titleZh": "FIPS 140-3 合规内核代理 RPM",
+    "titleEn": "FIPS Kernel Agent RPM",
+    "noteZh": "启用 FIPS 加密模块的 RHEL/AlmaLinux 发行包。",
+    "noteEn": "FIPS-validated crypto module build for RHEL hosts."
+  },
+  {
+    "id": "CV-04",
+    "platform": "macOS",
+    "arch": "arm64",
+    "checksum": "sha256:2a81c6e0f54b79d2...91c0 (pkg · 54 MB)",
+    "titleZh": "macOS Apple Silicon 签名安装包",
+    "titleEn": "macOS Apple Silicon Signed PKG",
+    "noteZh": "通用公证安装包，原生支持 M1–M4 芯片。",
+    "noteEn": "Notarized Apple Silicon PKG with native Metal UI."
+  },
+  {
+    "id": "CV-05",
+    "platform": "macOS",
+    "arch": "x86_64",
+    "checksum": "sha256:6d44b7a2e89c10f3...35b7 (dmg · 58 MB)",
+    "titleZh": "macOS Intel 桌面控制台 DMG",
+    "titleEn": "macOS Intel Desktop DMG",
+    "noteZh": "面向旧款 Intel Mac 工作站的拖拽镜像。",
+    "noteEn": "Signed drag-and-drop DMG for Intel macOS workstations."
+  },
+  {
+    "id": "CV-06",
+    "platform": "macOS",
+    "arch": "arm64",
+    "checksum": "sha256:1e95f3c7a28d46b0...62f4 (brew · 31 MB)",
+    "titleZh": "Homebrew Cask 命令行便携瓶",
+    "titleEn": "Homebrew ARM64 Bottle",
+    "noteZh": "含 zsh/fish 自动补全脚本与离线 man 手册。",
+    "noteEn": "Prebuilt bottle bundling zsh completions and manpages."
+  },
+  {
+    "id": "CV-07",
+    "platform": "Windows",
+    "arch": "x86_64",
+    "checksum": "sha256:8c22a1d9b47f30e6...54a9 (msi · 61 MB)",
+    "titleZh": "Windows Server 企业静默 MSI",
+    "titleEn": "Windows Enterprise Quiet MSI",
+    "noteZh": "支持 GPO 域控批量静默部署与服务注册。",
+    "noteEn": "GPO-ready unattended installer with Windows Service hook."
+  },
+  {
+    "id": "CV-08",
+    "platform": "Windows",
+    "arch": "arm64",
+    "checksum": "sha256:5f73e8b1c90a24d7...80c1 (zip · 44 MB)",
+    "titleZh": "Windows ARM64 绿色便携归档",
+    "titleEn": "Windows ARM64 Portable Zip",
+    "noteZh": "免管理员权限解压即用的轻量调试套件。",
+    "noteEn": "Portable admin-free zip archive for Surface ARM hosts."
+  },
+  {
+    "id": "CV-09",
+    "platform": "Windows",
+    "arch": "x86_64",
+    "checksum": "sha256:3d60c4f9a12b87e5...29d3 (exe · 49 MB)",
+    "titleZh": "DevSigner GUI 图形校验工具",
+    "titleEn": "DevSigner GUI Installer",
+    "noteZh": "可视化验证签名证书链与下载断点续传。",
+    "noteEn": "Visual certificate chain inspector and chunked downloader."
+  },
+  {
+    "id": "CV-10",
+    "platform": "Container",
+    "arch": "arm64",
+    "checksum": "sha256:0a18b5d2e74c69f1...94e2 (oci · 29 MB)",
+    "titleZh": "Distroless ARM64 Docker 基础镜像",
+    "titleEn": "Distroless ARM64 Docker Image",
+    "noteZh": "无 Shell 极简攻击面，附完整 SPDX SBOM。",
+    "noteEn": "Minimal distroless docker OCI tarball with SPDX SBOM."
+  },
+  {
+    "id": "CV-11",
+    "platform": "Container",
+    "arch": "x86_64",
+    "checksum": "sha256:e492f7a0c31b58d6...11b8 (oci · 31 MB)",
+    "titleZh": "Multi-Stage Runner Docker 镜像",
+    "titleEn": "Multi-Stage Runner Docker Image",
+    "noteZh": "内置构建缓存代理，兼容 BuildKit 并发推送。",
+    "noteEn": "Docker runner bundled with BuildKit registry cache proxy."
+  },
+  {
+    "id": "CV-12",
+    "platform": "Container",
+    "arch": "arm64",
+    "checksum": "sha256:d751c3e8a40f29b4...67a0 (helm · 18 MB)",
+    "titleZh": "AirGap Helm Chart 离线镜像包",
+    "titleEn": "AirGap Helm Mirror Bundle",
+    "noteZh": "单文件打包 K8s CRD 与双架构 OCI 摘要。",
+    "noteEn": "Self-contained Helm bundle with multi-arch OCI digests."
+  }
+]

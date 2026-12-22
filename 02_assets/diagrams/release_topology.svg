@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300">
+  <rect width="520" height="300" rx="14" fill="#0f172a"/>
+  <rect x="24" y="24" width="472" height="252" rx="10" fill="#1e293b" stroke="#334155"/>
+  <circle cx="48" cy="48" r="6" fill="#ef4444"/><circle cx="68" cy="48" r="6" fill="#f59e0b"/><circle cx="88" cy="48" r="6" fill="#10b981"/>
+  <rect x="44" y="76" width="210" height="84" rx="8" fill="#111827" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="272" y="76" width="204" height="84" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="60" y="108" fill="#93c5fd" font-family="monospace" font-size="13">cratevault v4.8-arm64</text>
+  <text x="60" y="132" fill="#f8fafc" font-family="monospace" font-size="12">SHA256 VERIFIED · 99.98%</text>
+  <text x="288" y="108" fill="#a7f3d0" font-family="monospace" font-size="13">COSIGN + SBOM READY</text>
+  <text x="288" y="132" fill="#e2e8f0" font-family="monospace" font-size="12">32 GLOBAL EDGE POPS</text>
+  <path d="M44 210 H476" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="110" cy="210" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="260" cy="210" r="9" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="410" cy="210" r="9" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+</svg>

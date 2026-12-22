@@ -1,0 +1,29 @@
+[
+  {
+    "id": "oss",
+    "nameZh": "Community 开源镜像",
+    "nameEn": "Community Open Mirror",
+    "priceCny": 1000,
+    "featured": false,
+    "descZh": "基础双栈 CDN · SHA-256 校验 · 开源仓库免费限额",
+    "descEn": "Dual-stack CDN · SHA-256 manifests · Public OSS quota"
+  },
+  {
+    "id": "team",
+    "nameZh": "Team 企业加速通道",
+    "nameEn": "Team Registry Mesh",
+    "priceCny": 3500,
+    "featured": true,
+    "descZh": "32 边缘 PoP · Cosign SBOM 签名 · 99.98% SLA",
+    "descEn": "32 edge PoPs · Cosign SBOM · 99.98% SLA guarantee"
+  },
+  {
+    "id": "airgap",
+    "nameZh": "AirGap 政企离线仓",
+    "nameEn": "Dedicated AirGap Vault",
+    "priceCny": 7000,
+    "featured": false,
+    "descZh": "离线加密镜像包 · 国密哈希校验 · 专属发布顾问",
+    "descEn": "Offline signed bundles · Dual-hash · Dedicated engineer"
+  }
+]
