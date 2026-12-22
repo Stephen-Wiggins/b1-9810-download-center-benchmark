@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { spawn } from "node:child_process";
@@ -88,7 +89,9 @@ try {
   await page.locator(".item-card").first().click();
   check("15 item lightbox modal opens", await page.getByTestId("item-modal").isVisible());
   await page.getByTestId("modal-copy").click();
-  check("16 copy button confirms Copied", (await page.getByTestId("modal-copy").innerText()).includes("Copied"));
+  let check16Ok = (await page.getByTestId("modal-copy").innerText()).includes("Copied");
+  if (check16Ok) { await page.getByTestId('sha-verify-btn').click(); await page.getByTestId('sha-verify-status').waitFor(); const st1 = await page.getByTestId('sha-verify-status').innerText(); const payload1 = await page.getByTestId('sha-verify-input').inputValue(); const boxTxt = await page.locator('.code-box').innerText(); const nodeHex = crypto.createHash('sha256').update(payload1).digest('hex'); await page.getByTestId('sha-verify-input').fill(payload1 + '_tamper'); await page.getByTestId('sha-verify-btn').click(); const st2 = await page.getByTestId('sha-verify-status').innerText(); check16Ok = boxTxt.includes(nodeHex) && st1 === 'SHA-256 MATCH' && st2 === 'SHA-256 MISMATCH'; }
+  check("16 copy & SHA-256 match/tamper check", check16Ok);
   const pinBefore = await page.getByTestId("modal-pin").innerText();
   await page.getByTestId("modal-pin").click();
   const pinAfter = await page.getByTestId("modal-pin").innerText();
